@@ -4,4 +4,4 @@ def int_sqrt(n):
         i += 1
     return i-1
 
-print(int_sqrt(16))
+print(int_sqrt(25))
